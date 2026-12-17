@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en" data-asset-prefix="../../">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Learning Tutor | Israel Odunaiya</title>
+  <meta name="description" content="Explore Insight, a local quiz tutor built with Flask and SQLite. Resume a quiz, review your answers, and practise missed concepts with optional AI coaching.">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../../css/shell.css">
+  <link rel="stylesheet" href="../../css/projects.css">
+  <link rel="stylesheet" href="../../css/project-detail.css">
+  <script>
+    (function () {
+      var m = localStorage.getItem('darkMode');
+      var dark = m === 'abled' || m === null;
+      document.documentElement.classList.add(dark ? 'theme-dark' : 'theme-light');
+    })();
+  </script>
+</head>
+<body class="body darkmode" data-page="projects" data-project-slug="ai-learning-tutor">
+<script>
+  (function () {
+    var m = localStorage.getItem('darkMode');
+    if (m === 'disabled') {
+      document.body.classList.remove('darkmode');
+      document.body.classList.add('lightmode');
+    }
+  })();
+</script>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <nav class="site-topnav" aria-label="Primary navigation">
+      <a href="/" class="site-topnav__brand" data-nav-home="true">
+        <span class="site-topnav__mark" aria-hidden="true">IO</span>
+        <span class="site-topnav__name">Israel Odunaiya</span>
+      </a>
+      <ul class="site-topnav__links">
+        <li><a href="/" class="site-topnav__link" data-nav-home="true">Home</a></li>
+        <li><a href="/projects/" class="site-topnav__link" aria-current="page">Projects</a></li>
+        <li><a href="/experience/" class="site-topnav__link">Experience</a></li>
+        <li><a href="/certifications/" class="site-topnav__link">Certifications</a></li>
+        <li><a href="/#about" class="site-topnav__link">About</a></li>
+        <li><a href="/#contact" class="site-topnav__link">Contact</a></li>
+      </ul>
+      <div class="site-topnav__actions">
+        <a href="../../assets/Portfolio_Resume.pdf" class="site-topnav__cv" target="_blank" rel="noopener noreferrer">CV</a>
+        <button type="button" id="dark-mode-toggle" class="dark-mode-toggle" aria-label="Switch to light mode" aria-pressed="true"><img src="../../assets/eclipse.svg" alt=""></button>
+        <button type="button" class="mobile-menu-toggle" id="mobile-menu-toggle" aria-expanded="false" aria-controls="mobile-menu-panel" aria-label="Open menu"><i class='bx bx-menu' aria-hidden="true"></i></button>
+      </div>
+    </nav>
+    <div class="mobile-menu-panel" id="mobile-menu-panel" role="dialog" aria-label="Site menu">
+      <a href="/" data-nav-home="true">Home</a>
+      <a href="/projects/">Projects</a>
+      <a href="/experience/">Experience</a>
+      <a href="/certifications/">Certifications</a>
+      <a href="/#about">About</a>
+      <a href="/#contact">Contact</a>
+      <a href="../../assets/Portfolio_Resume.pdf" target="_blank" rel="noopener noreferrer">CV</a>
+    </div>
+  </header>
+  <main id="main-content" class="project-detail-page project-detail-page--story">
+    <article class="project-story" aria-labelledby="tutor-project-title">
+      <nav class="project-story__breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="/projects/">Projects</a></li>
+          <li aria-current="page">AI Learning Tutor</li>
+        </ol>
+      </nav>
+
+      <header class="project-story__hero">
+        <div class="project-story__hero-copy">
+          <div class="project-story__eyebrow-row">
+            <p class="project-story__eyebrow">AI &middot; Education</p>
+            <p class="project-status project-status--documented"><span aria-hidden="true"></span>Documented</p>
+          </div>
+          <h1 id="tutor-project-title">AI Learning Tutor</h1>
+          <p class="project-story__summary">
+            I built Insight so learners can use a missed answer to decide what to study next.
+            After a quiz, they can compare their choice with the correct answer, read the explanation,
+            and generate five more questions on the concepts they missed.
+          </p>
+          <ul class="project-story__stack" aria-label="Project technologies">
+            <li><img src="../../assets/python-original.svg" alt="" width="18" height="18">Python</li>
+            <li><img src="../../assets/flask-original.svg" alt="" width="18" height="18">Flask</li>
+            <li><img src="../../assets/sqlite.svg" alt="" width="18" height="18">SQLite</li>
+            <li><img src="../../assets/javascript-original.svg" alt="" width="18" height="18">JavaScript</li>
+            <li><img src="../../assets/openai-original.svg" alt="" width="18" height="18">OpenAI API</li>
+          </ul>
+          <div class="project-story__actions">
+            <a class="project-story__action project-story__action--primary" href="https://github.com/Odunsegun/AI-learning-Tutor" target="_blank" rel="noopener noreferrer">
+              <i class="bx bxl-github" aria-hidden="true"></i> View on GitHub
+            </a>
+          </div>
+        </div>
+        <figure class="project-story-visual">
+          <a class="project-story-screenshot" href="../../assets/projects/ai-learning-tutor/quiz-results.png" aria-label="Open full-size screenshot: Football Players quiz results with two of five correct, an expanded answer explanation, and three concepts to revisit">
+            <img src="../../assets/projects/ai-learning-tutor/quiz-results.png" alt="Football Players quiz results with two of five correct, an expanded answer explanation, and three concepts to revisit" width="1917" height="1046" fetchpriority="high" decoding="async">
+          </a>
+          <figcaption>In this Football Players quiz, the learner missed a question about the 2015 final. The review shows their answer, the correction, and the FIFA source alongside follow-up practice.</figcaption>
+        </figure>
+      </header>
+
+      <section class="project-story__section" aria-labelledby="tutor-practice-title">
+        <div class="project-story__section-heading">
+          <h2 id="tutor-practice-title">From practice to feedback</h2>
+        </div>
+        <div class="project-story__prose-grid">
+          <div class="project-story__prose-block">
+            <p class="project-story__label">Saving and grading</p>
+            <p>Each selection and review flag is saved in SQLite. When the learner submits,
+              Flask grades the version of the quiz they answered. Editing a question later preserves the original score.</p>
+          </div>
+          <div class="project-story__prose-block">
+            <p class="project-story__label">Optional AI coaching</p>
+            <p>Saved questions, scores, and answer review work locally. With the OpenAI API connected,
+              learners can ask why their choice was wrong or request a new quiz. Generated questions go through an answer check before practice begins.</p>
+          </div>
+        </div>
+        <div class="project-story__screenshot-grid">
+          <figure class="project-story-visual">
+            <a class="project-story-screenshot" href="../../assets/projects/ai-learning-tutor/practice.png" aria-label="Open full-size screenshot: Practice home with Football Players as the topic, five questions, and medium difficulty selected">
+              <img src="../../assets/projects/ai-learning-tutor/practice.png" alt="Practice home with Football Players as the topic, five questions, and medium difficulty selected" width="1910" height="1037" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Start with a saved subject or pick a topic, question count, and difficulty for a custom quiz.</figcaption>
+          </figure>
+          <figure class="project-story-visual">
+            <a class="project-story-screenshot" href="../../assets/projects/ai-learning-tutor/quiz-workflow.png" aria-label="Open full-size screenshot: Six views of Insight showing practice, a quiz, answer review, results, Question Studio, and the mobile player">
+              <img src="../../assets/projects/ai-learning-tutor/quiz-workflow.png" alt="Six views of Insight showing practice, a quiz, answer review, results, Question Studio, and the mobile player" width="1380" height="920" loading="lazy" decoding="async">
+            </a>
+            <figcaption>The quiz player shows saved answers and flagged questions on desktop and mobile. The Identity fundamentals example pictured here uses mock AI coaching.</figcaption>
+          </figure>
+          <figure class="project-story-visual">
+            <a class="project-story-screenshot" href="../../assets/projects/ai-learning-tutor/question-studio.png" aria-label="Open full-size screenshot: Question Studio with fields for a question and four answers beside the learner's preview">
+              <img src="../../assets/projects/ai-learning-tutor/question-studio.png" alt="Question Studio with fields for a question and four answers beside the learner's preview" width="1916" height="1046" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Question Studio lets authors preview a question as they enter its choices, correct answer, and rationale.</figcaption>
+          </figure>
+          <figure class="project-story-visual">
+            <a class="project-story-screenshot" href="../../assets/projects/ai-learning-tutor/settings.png" aria-label="Open full-size screenshot: Practice preferences for question count, default difficulty, and text size, followed by an AI connection check">
+              <img src="../../assets/projects/ai-learning-tutor/settings.png" alt="Practice preferences for question count, default difficulty, and text size, followed by an AI connection check" width="1547" height="1027" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Learners can change text size and quiz defaults or check the AI connection. Saved quizzes and results also work offline.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <nav class="project-story__dock" aria-label="Project navigation">
+        <a class="project-story__dock-link project-story__dock-link--previous" href="/projects/interstellar-cannon/" rel="prev">
+          <span class="project-story__dock-icon" aria-hidden="true"><i class="bx bx-left-arrow-alt"></i></span>
+          <span><small>Previous project</small><strong>Interstellar Cannon</strong></span>
+        </a>
+        <a class="project-story__dock-link project-story__dock-link--archive" href="/projects/">
+          <span class="project-story__dock-icon" aria-hidden="true"><i class="bx bx-grid-alt"></i></span>
+          <span><small>All Projects</small><strong>Browse the archive</strong></span>
+        </a>
+        <a class="project-story__dock-link project-story__dock-link--next" href="/projects/hotel-management-system/" rel="next">
+          <span><small>Next project</small><strong>Hotel Management System</strong></span>
+          <span class="project-story__dock-icon" aria-hidden="true"><i class="bx bx-right-arrow-alt"></i></span>
+        </a>
+      </nav>
+    </article>
+  </main>
+  <section class="chatbot-section" id="chatbot">
+    <div id="chatbox" class="chatbox hidden">
+      <div class="chatbox-header">
+        <div class="chatbox-header-left">
+          <img src="../../assets/avatar.svg" alt="Insight Avatar" class="header-avatar">
+          <span>Insight</span>
+        </div>
+        <div class="chatbox-controls">
+          <button id="chat-reset" aria-label="Reset Chat"><img src="../../assets/reset.svg" alt="Reset Icon"></button>
+          <button id="chat-close" aria-label="Close Chat"><img src="../../assets/close2.svg" alt="Close Icon"></button>
+        </div>
+      </div>
+      <div id="chat-messages" class="chatbox-messages">
+        <div id="welcome-card" class="welcome-card">
+          <img src="../../assets/avatar.svg" class="welcome-avatar" alt="Insight Avatar">
+          <h3>Insight</h3>
+          <p>Your personal AI assistant. Ask me about Israel's projects, skills, or experience!</p>
+        </div>
+      </div>
+      <form id="chat-form" class="chatbox-form">
+        <input type="text" id="chat-input" placeholder="Right here..." required>
+        <button type="submit" id="chat-send" aria-label="Send message">➤</button>
+      </form>
+    </div>
+    <div id="chat-toggle" class="chat-toggle" role="button" tabindex="0" aria-label="Open portfolio assistant">
+      <img src="../../assets/chat.svg" alt="">
+    </div>
+    <div id="reset-modal" class="reset-modal hidden" aria-hidden="true">
+      <div class="reset-modal-content" role="dialog" aria-modal="true" aria-labelledby="reset-title">
+        <div class="reset-modal-header">
+          <span id="reset-title">Restart Conversation</span>
+          <button id="reset-close" class="reset-close" type="button">✖</button>
+        </div>
+        <p>Are you sure you want to restart a new conversation?</p>
+        <div class="reset-modal-actions">
+          <button id="reset-confirm" class="reset-confirm" type="button">Restart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+  <script src="../../js/theme.js" defer></script>
+  <script src="../../js/nav.js" defer></script>
+  <script src="../../js/cursor.js" defer></script>
+  <script src="../../main.js" defer></script>
+</body>
+</html>

@@ -604,6 +604,22 @@ body.lightmode .project-detail-page--story {
   line-height: 1.45;
 }
 
+.project-story__screenshot-grid {
+  align-items: start;
+}
+
+.project-story-screenshot,
+.project-story-screenshot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.project-story-screenshot:focus-visible {
+  outline: 3px solid var(--project-cyan);
+  outline-offset: -3px;
+}
+
 .project-story-browser {
   overflow: hidden;
   background: #f6f8fb;
@@ -715,7 +731,8 @@ body.lightmode .project-detail-page--story {
   line-height: 1.1;
 }
 
-.project-story__prose-grid {
+.project-story__prose-grid,
+.project-story__screenshot-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.15rem 1.5rem;
@@ -1318,6 +1335,7 @@ body.lightmode .project-detail-page--story {
 
   .project-story__facts,
   .project-story__prose-grid,
+  .project-story__screenshot-grid,
   .project-story__features,
   .project-story__reflection-grid,
   .project-story__dock {

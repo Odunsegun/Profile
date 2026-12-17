@@ -105,6 +105,25 @@ window.PROJECT_ARCHIVE = [
     placeholderIcon: null
   },
   {
+    slug: "ai-learning-tutor",
+    title: "AI Learning Tutor",
+    summary:
+      "Resume a quiz, review missed answers, and generate five more questions on the concepts you missed.",
+    image: "assets/projects/ai-learning-tutor/cover.png",
+    imageAlt: "Insight AI Learning Tutor cover with an identity quiz open on a phone",
+    categories: ["ai-ml", "software"],
+    technologies: [
+      { name: "Flask", brand: "#6dbba5" },
+      { name: "SQLite", brand: "#58b5e5" },
+      { name: "JavaScript", brand: "#f7df1e" },
+      { name: "OpenAI API", brand: "#75c9b7" }
+    ],
+    status: "documented",
+    liveUrl: null,
+    repositoryUrl: "https://github.com/Odunsegun/AI-learning-Tutor",
+    caseStudyUrl: "/projects/ai-learning-tutor/"
+  },
+  {
     slug: "hotel-management-system",
     title: "Hotel Management System",
     summary:

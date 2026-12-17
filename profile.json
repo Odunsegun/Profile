@@ -130,8 +130,8 @@
     },
     {
       "name": "AI Learning Tutor",
-      "description": "Local Flask and JavaScript learning prototype with saved question banks and learner progress in JSON files. Selects questions using topic performance and generates custom-topic quizzes through the OpenAI API. Validates question count, four distinct options and matching correct answers before presentation; not a large production education platform.",
-      "technologies": ["Python", "Flask", "JavaScript", "HTML"],
+      "description": "Insight saves quiz answers and progress in SQLite so learners can resume practice. Flask grades the submitted quiz and shows the reasoning behind each answer. Optional OpenAI features explain a selected mistake and generate five follow-up questions on missed concepts.",
+      "technologies": ["Python", "Flask", "SQLite", "JavaScript", "OpenAI API"],
       "link": "https://github.com/Odunsegun/AI-learning-Tutor"
     },
     {

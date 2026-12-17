@@ -157,14 +157,19 @@ document.addEventListener("DOMContentLoaded", () => {
   const recordPaths = new Set([
     "/projects/azure-fitness-tracker/", "/projects/football-tracking/",
     "/projects/enterprise-network-security-lab/", "/projects/interstellar-cannon/",
+    "/projects/ai-learning-tutor/",
     "/projects/hotel-management-system/", "/projects/vacation-finder/",
     "/projects/web-ctf/", "/projects/r-internet-analysis/",
     "/experience/constellation-software/", "/certifications/"
   ]);
-  const cardImages = new Set(["/assets/fitness-tracker.png", "/assets/ML-photo.png", "/assets/interstellar-cannon.png"]);
+  const cardImages = new Set([
+    "/assets/fitness-tracker.png", "/assets/ML-photo.png", "/assets/interstellar-cannon.png",
+    "/assets/projects/ai-learning-tutor/cover.png"
+  ]);
   const externalLinks = new Set([
     "https://github.com/Odunsegun/azure-fitness-tracker", "https://github.com/Odunsegun/football-tracking",
     "https://github.com/Odunsegun/enterprise-network-security-lab", "https://github.com/Odunsegun/Interstellar-Cannon",
+    "https://github.com/Odunsegun/AI-learning-Tutor",
     "https://github.com/Odunsegun/Hotel-Management-System", "https://github.com/Odunsegun/Vacation-Finder-App",
     "https://github.com/Odunsegun/Capture-The-Flag-CTF-Web-Security-Challenge", "https://github.com/Odunsegun/R-Internet-Analysis",
     "https://wonderful-forest-08c0abc0f.1.azurestaticapps.net/"

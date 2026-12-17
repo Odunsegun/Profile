@@ -1,4 +1,4 @@
-// Owner-approved card metadata, 29 October 2026. Facts are joined by name from
+// Portfolio card metadata. Facts are joined by name from
 // profile.json; ordering is explicit and does not depend on array position.
 const PROJECTS = [
   { slug: 'azure-fitness-tracker', name: 'Azure Fitness Tracker', section: 'featured', order: 10,
@@ -8,6 +8,8 @@ const PROJECTS = [
   { slug: 'enterprise-network-security-lab', name: 'Enterprise Network Security Lab', section: 'featured', order: 30 },
   { slug: 'interstellar-cannon', name: 'Interstellar Cannon', section: 'featured', order: 40,
     image: { src: '/assets/interstellar-cannon.png', alt: 'Interstellar Cannon simulation showing the Sun, planets, and a projectile path' } },
+  { slug: 'ai-learning-tutor', name: 'AI Learning Tutor', section: 'archive', order: 45,
+    image: { src: '/assets/projects/ai-learning-tutor/cover.png', alt: 'Insight AI Learning Tutor cover with an identity quiz open on a phone' } },
   { slug: 'hotel-management-system', name: 'Hotel Management System', section: 'archive', order: 50 },
   { slug: 'vacation-finder', name: 'Vacation Finder App', section: 'archive', order: 60 },
   { slug: 'web-ctf', name: 'CTF Web Security Challenge', section: 'archive', order: 70 },
@@ -23,6 +25,7 @@ const EXTERNAL = new Set([
   'https://github.com/Odunsegun/football-tracking',
   'https://github.com/Odunsegun/enterprise-network-security-lab',
   'https://github.com/Odunsegun/Interstellar-Cannon',
+  'https://github.com/Odunsegun/AI-learning-Tutor',
   'https://github.com/Odunsegun/Hotel-Management-System',
   'https://github.com/Odunsegun/Vacation-Finder-App',
   'https://github.com/Odunsegun/Capture-The-Flag-CTF-Web-Security-Challenge',
