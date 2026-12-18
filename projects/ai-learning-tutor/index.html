@@ -76,9 +76,8 @@
           </div>
           <h1 id="tutor-project-title">AI Learning Tutor</h1>
           <p class="project-story__summary">
-            I built Insight so learners can use a missed answer to decide what to study next.
-            After a quiz, they can compare their choice with the correct answer, read the explanation,
-            and generate five more questions on the concepts they missed.
+            Insight is a local quiz app for people studying on their own. It saves an unfinished quiz,
+            explains missed answers, and uses optional AI coaching to turn those mistakes into a new practice set.
           </p>
           <ul class="project-story__stack" aria-label="Project technologies">
             <li><img src="../../assets/python-original.svg" alt="" width="18" height="18">Python</li>
@@ -92,57 +91,152 @@
               <i class="bx bxl-github" aria-hidden="true"></i> View on GitHub
             </a>
           </div>
+          <dl class="project-story__facts" aria-label="Project facts">
+            <div>
+              <dt>Role</dt>
+              <dd>Full-stack developer</dd>
+            </div>
+            <div>
+              <dt>Format</dt>
+              <dd>Local web app</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Targeted quiz practice</dd>
+            </div>
+          </dl>
         </div>
         <figure class="project-story-visual">
           <a class="project-story-screenshot" href="../../assets/projects/ai-learning-tutor/quiz-results.png" aria-label="Open full-size screenshot: Football Players quiz results with two of five correct, an expanded answer explanation, and three concepts to revisit">
             <img src="../../assets/projects/ai-learning-tutor/quiz-results.png" alt="Football Players quiz results with two of five correct, an expanded answer explanation, and three concepts to revisit" width="1917" height="1046" fetchpriority="high" decoding="async">
           </a>
-          <figcaption>In this Football Players quiz, the learner missed a question about the 2015 final. The review shows their answer, the correction, and the FIFA source alongside follow-up practice.</figcaption>
+          <figcaption>Two of five correct on Football Players. Opening the question about the 2015 final shows the selected answer, Homare Sawa, beside the correct answer, Carli Lloyd, and a link to the FIFA source.</figcaption>
         </figure>
       </header>
 
-      <section class="project-story__section" aria-labelledby="tutor-practice-title">
-        <div class="project-story__section-heading">
-          <h2 id="tutor-practice-title">From practice to feedback</h2>
-        </div>
-        <div class="project-story__prose-grid">
-          <div class="project-story__prose-block">
-            <p class="project-story__label">Saving and grading</p>
-            <p>Each selection and review flag is saved in SQLite. When the learner submits,
-              Flask grades the version of the quiz they answered. Editing a question later preserves the original score.</p>
+      <section class="project-story__section project-story__section--overview" aria-labelledby="tutor-overview-title">
+        <div class="project-story__section-copy">
+          <div class="project-story__section-heading">
+            <h2 id="tutor-overview-title">Overview</h2>
           </div>
-          <div class="project-story__prose-block">
-            <p class="project-story__label">Optional AI coaching</p>
-            <p>Saved questions, scores, and answer review work locally. With the OpenAI API connected,
-              learners can ask why their choice was wrong or request a new quiz. Generated questions go through an answer check before practice begins.</p>
+          <div class="project-story__prose-grid">
+            <div class="project-story__prose-block">
+              <p class="project-story__label">Why I built it</p>
+              <p>A score tells a learner how many questions they got right. Figuring out what to study next takes more work. I wanted someone who mixed up authentication and authorization to be able to practise that distinction straight away.</p>
+            </div>
+            <div class="project-story__prose-block">
+              <p class="project-story__label">My role</p>
+              <p>I built the quiz player in JavaScript, wrote the Flask routes that save and grade attempts, and connected the OpenAI API for custom questions and coaching.</p>
+            </div>
+            <div class="project-story__prose-block project-story__prose-block--wide">
+              <p class="project-story__label">Starting a session</p>
+              <p>Learners can pick a saved subject such as mathematics or cybersecurity. For a custom quiz, they enter a topic and choose the length and difficulty. In the example shown here, the learner asks for five medium questions about football players.</p>
+            </div>
           </div>
         </div>
-        <div class="project-story__screenshot-grid">
-          <figure class="project-story-visual">
-            <a class="project-story-screenshot" href="../../assets/projects/ai-learning-tutor/practice.png" aria-label="Open full-size screenshot: Practice home with Football Players as the topic, five questions, and medium difficulty selected">
-              <img src="../../assets/projects/ai-learning-tutor/practice.png" alt="Practice home with Football Players as the topic, five questions, and medium difficulty selected" width="1910" height="1037" loading="lazy" decoding="async">
-            </a>
-            <figcaption>Start with a saved subject or pick a topic, question count, and difficulty for a custom quiz.</figcaption>
-          </figure>
-          <figure class="project-story-visual">
-            <a class="project-story-screenshot" href="../../assets/projects/ai-learning-tutor/quiz-workflow.png" aria-label="Open full-size screenshot: Six views of Insight showing practice, a quiz, answer review, results, Question Studio, and the mobile player">
-              <img src="../../assets/projects/ai-learning-tutor/quiz-workflow.png" alt="Six views of Insight showing practice, a quiz, answer review, results, Question Studio, and the mobile player" width="1380" height="920" loading="lazy" decoding="async">
-            </a>
-            <figcaption>The quiz player shows saved answers and flagged questions on desktop and mobile. The Identity fundamentals example pictured here uses mock AI coaching.</figcaption>
-          </figure>
-          <figure class="project-story-visual">
-            <a class="project-story-screenshot" href="../../assets/projects/ai-learning-tutor/question-studio.png" aria-label="Open full-size screenshot: Question Studio with fields for a question and four answers beside the learner's preview">
-              <img src="../../assets/projects/ai-learning-tutor/question-studio.png" alt="Question Studio with fields for a question and four answers beside the learner's preview" width="1916" height="1046" loading="lazy" decoding="async">
-            </a>
-            <figcaption>Question Studio lets authors preview a question as they enter its choices, correct answer, and rationale.</figcaption>
-          </figure>
-          <figure class="project-story-visual">
-            <a class="project-story-screenshot" href="../../assets/projects/ai-learning-tutor/settings.png" aria-label="Open full-size screenshot: Practice preferences for question count, default difficulty, and text size, followed by an AI connection check">
-              <img src="../../assets/projects/ai-learning-tutor/settings.png" alt="Practice preferences for question count, default difficulty, and text size, followed by an AI connection check" width="1547" height="1027" loading="lazy" decoding="async">
-            </a>
-            <figcaption>Learners can change text size and quiz defaults or check the AI connection. Saved quizzes and results also work offline.</figcaption>
-          </figure>
+
+        <figure class="project-story-visual">
+          <a class="project-story-screenshot" href="../../assets/projects/ai-learning-tutor/practice.png" aria-label="Open full-size screenshot: Practice home with Football Players as the topic, five questions, and medium difficulty selected">
+            <img src="../../assets/projects/ai-learning-tutor/practice.png" alt="Practice home with Football Players as the topic, five questions, and medium difficulty selected" width="1910" height="1037" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Practice home offers a custom Football Players quiz and a library of saved questions.</figcaption>
+        </figure>
+      </section>
+
+      <section class="project-story__section project-story__section--build" aria-labelledby="tutor-practice-title">
+        <div class="project-story__section-copy">
+          <div class="project-story__section-heading">
+            <h2 id="tutor-practice-title">A quiz from start to finish</h2>
+          </div>
+          <dl class="project-story__build-list">
+            <div>
+              <dt>Answer</dt>
+              <dd>Each choice is saved as the learner goes. They can flag a question, leave the quiz, and return in the same browser to finish it.</dd>
+            </div>
+            <div>
+              <dt>Review</dt>
+              <dd>Before submitting, the learner sees all their selections together. They can jump back to a flagged or unanswered question and change their choice.</dd>
+            </div>
+            <div>
+              <dt>Practise</dt>
+              <dd>In the identity quiz pictured here, the learner chose “Grant access to resources” as the purpose of authentication. The review explains that authentication verifies identity. The learner can then request five new questions about the concept they missed.</dd>
+            </div>
+          </dl>
         </div>
+
+        <figure class="project-story-visual">
+          <a class="project-story-screenshot" href="../../assets/projects/ai-learning-tutor/quiz-workflow.png" aria-label="Open full-size screenshot: Six views of Insight showing practice, a quiz, answer review, results, Question Studio, and the mobile player">
+            <img src="../../assets/projects/ai-learning-tutor/quiz-workflow.png" alt="Six views of Insight showing practice, a quiz, answer review, results, Question Studio, and the mobile player" width="1380" height="920" loading="lazy" decoding="async">
+          </a>
+          <figcaption>The identity quiz runs from topic selection to a 4/5 result. The mobile view shows a saved selection and a flagged question. This demonstration used a mock provider for coaching.</figcaption>
+        </figure>
+      </section>
+
+      <section class="project-story__section project-story__section--overview" aria-labelledby="tutor-build-title">
+        <div class="project-story__section-copy">
+          <div class="project-story__section-heading">
+            <h2 id="tutor-build-title">Inside the Build</h2>
+          </div>
+          <dl class="project-story__build-list">
+            <div>
+              <dt>Browser</dt>
+              <dd>The player sends the ID of each selected option to Flask. Until submission, the browser receives only the questions, choices, and saved answers it needs to display the quiz.</dd>
+            </div>
+            <div>
+              <dt>Grading</dt>
+              <dd>SQLite keeps a copy of each quiz and its answer key. Flask scores the saved selections in one transaction, so submitting twice returns the same result.</dd>
+            </div>
+            <div>
+              <dt>Coaching</dt>
+              <dd>When a learner asks for an explanation, the model receives their choice, the correct answer, and the stored rationale. Insight saves the explanation so the learner can read it again in History.</dd>
+            </div>
+          </dl>
+          <aside class="project-story__decision" aria-labelledby="tutor-decision-title">
+            <p class="project-story__label">Engineering decision</p>
+            <h3 id="tutor-decision-title">Keep the quiz version the learner answered</h3>
+            <p>An author can correct a question in Studio after someone has taken it. The edit creates a new version. The earlier attempt keeps its original question and score, and its review shows a correction notice.</p>
+          </aside>
+        </div>
+
+        <figure class="project-story-visual">
+          <a class="project-story-screenshot" href="../../assets/projects/ai-learning-tutor/question-studio.png" aria-label="Open full-size screenshot: Question Studio with fields for a question and four answers beside the learner's preview">
+            <img src="../../assets/projects/ai-learning-tutor/question-studio.png" alt="Question Studio with fields for a question and four answers beside the learner's preview" width="1916" height="1046" loading="lazy" decoding="async">
+          </a>
+          <figcaption>In Question Studio, an author enters four choices, selects the correct option, and explains it. The preview shows how the question will read to a learner.</figcaption>
+        </figure>
+      </section>
+
+      <section class="project-story__section project-story__section--reflection" aria-labelledby="tutor-reflection-title">
+        <div class="project-story__section-copy">
+          <div class="project-story__section-heading">
+            <h2 id="tutor-reflection-title">Challenges &amp; Takeaways</h2>
+          </div>
+          <div class="project-story__reflection-grid">
+            <div class="project-story__reflection-item">
+              <p class="project-story__label">Checking generated answers</p>
+              <p>A multiple-choice question can have four distinct options and still have two defensible answers. Insight checks the proposed question against a calculation or supporting sources and withholds a generated set if the answer is ambiguous.</p>
+            </div>
+            <div class="project-story__reflection-item">
+              <p class="project-story__label">Working offline</p>
+              <p>I kept grading independent of the model. If the AI connection drops, a learner can still finish a saved quiz, see their score, and reopen earlier feedback.</p>
+            </div>
+            <div class="project-story__reflection-item">
+              <p class="project-story__label">What I tested</p>
+              <p>Backend tests cover two submissions arriving together and a final edit arriving during grading. Browser tests follow a learner through a reload, a resumed quiz, submission, and follow-up practice on desktop and mobile layouts.</p>
+            </div>
+            <div class="project-story__reflection-item">
+              <p class="project-story__label">What I would evaluate next</p>
+              <p>Some incorrect options in the identity question bank are easy to rule out. A human review of how plausible each choice is would help distinguish a question that tests understanding from one a learner can guess.</p>
+            </div>
+          </div>
+        </div>
+
+        <figure class="project-story-visual">
+          <a class="project-story-screenshot" href="../../assets/projects/ai-learning-tutor/settings.png" aria-label="Open full-size screenshot: Practice preferences for question count, default difficulty, and text size, followed by an AI connection check">
+            <img src="../../assets/projects/ai-learning-tutor/settings.png" alt="Practice preferences for question count, default difficulty, and text size, followed by an AI connection check" width="1547" height="1027" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Settings lets the learner test the AI connection, choose a default difficulty, and enlarge the text. Saved practice remains available when the model is offline.</figcaption>
+        </figure>
       </section>
 
       <nav class="project-story__dock" aria-label="Project navigation">
