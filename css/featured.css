@@ -98,14 +98,13 @@ body.lightmode .featured-card {
   background: #fff;
 }
 
-#featured-projects .featured-card__image--simulation {
-  object-position: right bottom;
+#featured-projects .featured-card__image--tutor {
+  object-fit: contain;
 }
 
 @media (max-width: 760px) {
   #featured-projects .featured-card__image--fitness,
-  #featured-projects .featured-card__image--football,
-  #featured-projects .featured-card__image--simulation {
+  #featured-projects .featured-card__image--football {
     object-fit: contain;
     object-position: center;
   }

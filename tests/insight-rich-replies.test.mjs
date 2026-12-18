@@ -16,7 +16,7 @@ test('catalog has explicit featured order independent of profile array positions
   assert.deepEqual(createCatalog(reversed), catalog);
   assert.deepEqual([...catalog.values()].filter(item => item.section === 'featured').sort((a, b) => a.order - b.order).map(item => item.id), [
     'project:azure-fitness-tracker', 'project:football-tracking',
-    'project:enterprise-network-security-lab', 'project:interstellar-cannon',
+    'project:enterprise-network-security-lab', 'project:ai-learning-tutor',
   ]);
 });
 
